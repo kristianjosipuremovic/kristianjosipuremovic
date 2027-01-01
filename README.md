@@ -15,7 +15,8 @@ I design and direct Kafka, City Desk 3D and Notebook, and build them with Claude
 
 ## Next
 
-- Turn an old Dell XPS into a local AI machine: a minimal Linux install running open speech-to-text, language and voice models, so Kafka can think on my own hardware.
+- **Local AI machine:** turn an old Dell XPS into a dedicated Linux machine running an open model such as Qwen, which can also become Kafka's brain.
+- **AI agents for security:** bring an agent into my SOC lab to work alongside me. I'm also exploring a gatekeeper that checks each tool call an agent makes, then allows it, denies it or asks me.
 - CompTIA CySA+.
 
 ## Interests
